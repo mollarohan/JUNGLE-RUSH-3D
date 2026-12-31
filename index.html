@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#12361f">
+<title>Jungle Rush 3D</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="hud" hidden>
+  <button data-a="pause" aria-label="Pause">⏸</button>
+  <span>🪙 <b id="coins">0</b></span>
+  <span>Score <b id="score">0</b></span>
+  <span><b id="dist">0</b> m</span>
+  <span>Best <b id="best">0</b></span>
+  <div id="power"></div>
+</div>
+<main id="panel"></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
